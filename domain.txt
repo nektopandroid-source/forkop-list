@@ -1,5 +1,6 @@
 arcadepunks.com
 archive.org
+checkout.playstation.com
 clck.ru
 dolphin-emu.org
 files.nexus-cdn.com
