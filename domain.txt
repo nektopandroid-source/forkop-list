@@ -5,7 +5,6 @@ dolphin-emu.org
 files.nexus-cdn.com
 i2hard.ru
 mega.nz
-my.serv.host
 myprivacy.dpgmedia.nl
 nexusmods.com
 online-fix.me
