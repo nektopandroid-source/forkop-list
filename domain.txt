@@ -13,6 +13,7 @@ openwrt-router.ru
 portwatch-vi.xyz
 pythonhosted.org
 romsforever.co
+romulation.org
 serv.host
 tweakers.net
 tweaktown.com
