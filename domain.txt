@@ -21,4 +21,5 @@ serv.host
 tweakers.net
 tweaktown.com
 webosbrew.org
+xiaomi.com
 yeggi.com
